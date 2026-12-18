@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灰心和雪域之下网红视频_高原纪实短片_藏地影像创作者</title>
+<meta name="description" content="灰心和雪域之下网红视频：聚焦高原纪实短片创作，记录雪山之下的真实人物与生活片段，提供作品解析、幕后故事与观看指南。">
+<meta name="keywords" content="灰心和雪域之下网红视频,雪域之下,高原纪实短片,藏地影像,网红视频">
+<link rel="canonical" href="https://www.xueyuzhixia.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="灰心和雪域之下网红视频_高原纪实短片_藏地影像创作者">
+<meta property="og:description" content="灰心和雪域之下网红视频：聚焦高原纪实短片创作，记录雪山之下的真实人物与生活片段。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1d4d66;
+  --brand-soft:#dceaf2;
+  --accent:#e0763a;
+  --accent-soft:#fbe6d8;
+  --ink:#1a2a33;
+  --ink-2:#3d5561;
+  --muted:#6b818c;
+  --line:#cfdde4;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,77,102,.10);
+  --shadow-lg:0 14px 40px rgba(29,77,102,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.1rem,2.2vw,1.5rem);
+  font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand) 0%,var(--brand-deep) 60%,var(--accent) 140%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.93rem;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  color:#f2f8fb;
+  background:
+    linear-gradient(180deg,rgba(18,48,64,.82),rgba(23,62,82,.72) 55%,rgba(29,77,102,.88)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,9vw,6rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:90px;
+  background:linear-gradient(180deg,rgba(244,248,250,0),var(--bg));
+}
+.hero-grid{position:relative;z-index:2;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+.hero h1{
+  font-size:clamp(1.6rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 .9rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#f6b78c;}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#d5e6ef;margin:0 0 1.5rem;max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c96428;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,118,58,.35);}
+.btn-ghost{border-color:rgba(242,248,251,.6);color:#f2f8fb;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(242,248,251,.15);transform:translateY(-2px);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.22);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.7rem;}
+.hero-stats div strong{display:block;font-size:clamp(1.1rem,2.6vw,1.5rem);color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#bcd4e0;letter-spacing:.5px;}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+section:nth-of-type(even){background:#eaf2f6;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.3rem,2.8vw,1.85rem);line-height:1.35;margin:0 0 .6rem;color:var(--brand-deep);}
+h3{font-size:clamp(1.02rem,1.7vw,1.18rem);margin:0 0 .45rem;color:var(--ink);}
+.section-head p{margin:0;color:var(--ink-2);}
+
+/* ---------- Intro ---------- */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start;}
+.intro-copy p{margin:0 0 1rem;color:var(--ink-2);}
+.tags-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.32rem .8rem;border-radius:999px;font-size:.84rem;font-weight:600;
+}
+.intro-card{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.intro-card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);}
+.intro-card li{margin-bottom:.5rem;}
+
+/* ---------- Filters + cards ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem;}
+.search-box{position:relative;flex:1 1 240px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--muted);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.1rem;line-height:1;
+}
+.chip-group{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem;}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(29,77,102,.88);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body p{margin:.2rem 0 .9rem;color:var(--ink-2);font-size:.92rem;flex:1;}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.32rem .75rem;font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#a8501f;}
+.act.is-saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);
+}
+
+/* ---------- Story / timeline ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.story-figure img{aspect-ratio:5/4;object-fit:cover;}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 1.3rem 1.3rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(224,118,58,.16);
+}
+.timeline strong{display:block;color:var(--brand-deep);font-size:.92rem;letter-spacing:.4px;}
+.timeline span{font-size:.9rem;color:var(--ink-2);}
+
+/* ---------- Quote band ---------- */
+.quote-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf4f9;padding:clamp(2rem,5vw,3rem) 0;
+}
+.quote-band blockquote{
+  margin:0;font-size:clamp(1.05rem,2.3vw,1.4rem);line-height:1.7;font-weight:600;max-width:60ch;
+}
+.quote-band cite{display:block;margin-top:.9rem;font-size:.9rem;font-style:normal;color:#b9d6e4;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.9rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-item h3{margin:0;}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--brand-deep);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;flex:0 0 auto;transition:transform .25s;}
+.faq-q[aria-expanded="true"]::after{content:"－";}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem;display:none;}
+.faq-a p{margin:0;}
+.faq-item.open .faq-a{display:block;}
+
+/* ---------- CTA / footer ---------- */
+.cta{
+  text-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.8rem,4vw,2.8rem);box-shadow:var(--shadow);
+}
+.cta p{color:var(--ink-2);max-width:56ch;margin:.4rem auto 1.4rem;}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;}
+.site-footer{
+  background:var(--ink);color:#c6d6de;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.6px;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#c6d6de;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#f6b78c;}
+.footer-note{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#93a9b4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- Floating ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:var(--ink);color:#fff;padding:.62rem 1.1rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.25s;z-index:90;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- Modal ---------- */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,38,50,.62);z-index:100;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-backdrop.open{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-top:0;color:var(--brand-deep);}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal textarea,.modal input{
+  width:100%;font-family:inherit;font-size:.93rem;padding:.6rem .8rem;border:1px solid var(--line);
+  border-radius:10px;color:var(--ink);margin-bottom:.8rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .intro-grid,.story-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 0;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;}
+  .nav a{padding:.75rem 1.1rem;border-radius:0;}
+  .header-inner{position:relative;}
+  .hero{padding-top:2.4rem;}
+  .hero-stats{gap:1.1rem;}
+  .cards{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{gap:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">雪</span>
+      灰心和雪域之下网红视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">创作理念</a></li>
+        <li><a href="#works">作品图鉴</a></li>
+        <li><a href="#story">幕后纪事</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与创作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle"><em>灰心和雪域之下</em>网红视频：把高原的真实，拍成一段段可被看见的日常</h1>
+        <p class="lead">灰心和雪域之下网红视频是一个以高原纪实为核心的影像计划。我们走进雪山脚下的村庄、牧场与集市，用短镜头的节奏记录普通人真实的呼吸与讲述，让遥远的雪域日常拥有一份被认真对待的影像档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品图鉴</a>
+          <a class="btn btn-ghost" href="#story">了解幕后纪事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 年</strong><span>持续影像记录</span></div>
+          <div><strong>128 部</strong><span>已完成短片</span></div>
+          <div><strong>41 位</strong><span>长期合作讲述者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=70" alt="雪域之下网红视频拍摄现场：清晨阳光照亮雪山山脊与高原牧场" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作理念</span>
+        <h2 id="aboutTitle">灰心和雪域之下网红视频，记录的不只是风景</h2>
+        <p>我们相信，一段真正有力量的雪域短片，应该先被人看见，再被理解。因此从选题到剪辑，我们始终围绕“人”展开。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <p>在高原拍摄，最容易拍到的往往是雪山、经幡和云海，这些画面足够壮阔，却也容易把当地生活简化成背景。灰心和雪域之下网红视频选择了一条更慢的路径：先与讲述者相处，再打开相机。一个清晨的挤奶、一场临时的邻里聚会、一次被风雪打断的转场，都比风景更能说明雪域之下的人如何生活。</p>
+          <p>我们把每部短片控制在三到八分钟，用生活化的旁白、现场收音与克制的配乐，保留环境本来的声音质感。视频中的藏语对话会配上中文与英文双语字幕，让不熟悉当地的观众也能跟上情绪与节奏，而不是只停留在地理层面的想象。</p>
+          <p>六年下来，我们的素材库里存下了超过一千小时的高原纪实影像。它们有一部分被剪成了公开发布的网红视频，更多则成为一份可持续补充的民间影像档案，供后续的创作者、研究者与观众反复调取观看。</p>
+          <div class="tags-row" aria-label="内容标签">
+            <span class="tag">高原纪实</span>
+            <span class="tag">雪域之下</span>
+            <span class="tag">人物访谈</span>
+            <span class="tag">生活日常</span>
+            <span class="tag">双语字幕</span>
+            <span class="tag">自然声场</span>
+          </div>
+        </div>
+        <aside class="intro-card">
+          <h3>一条短片诞生的四个环节</h3>
+          <ul>
+            <li><strong>选题共议：</strong>与讲述者一起确认想被记录的内容，避免预设剧本。</li>
+            <li><strong>轻量拍摄：</strong>以两人小组与手持设备为主，尽量减少拍摄对日常的干扰。</li>
+            <li><strong>同期剪辑：</strong>保留现场声与自然停顿，让情绪有呼吸的空间。</li>
+            <li><strong>回看确认：</strong>成片先给讲述者观看，确认无误后再对外发布。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品图鉴</span>
+        <h2 id="worksTitle">雪域之下网红视频作品，可按主题筛选与检索</h2>
+        <p>使用标签筛选或关键词搜索，快速找到你喜欢的高原纪实短片。所有条目均为灰心和雪域之下网红视频计划的公开作品。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="workSearch">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索标题或关键词，如“牧场”“集市”">
+        </div>
+        <div class="chip-group" role="group" aria-label="主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="人物" aria-pressed="false">人物</button>
+          <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+          <button class="chip" data-filter="雪山" aria-pressed="false">雪山</button>
+          <button class="chip" data-filter="手艺" aria-pressed="false">手艺</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite">共 6 部作品</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="人物" data-title="挤奶的清晨 阿珍与她的三十头牦牛">
+          <div class="card-media">
+            <span class="card-badge">人物</span>
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="雪域之下网红视频《挤奶的清晨》：高原牧民在晨雾中照看牦牛群" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>挤奶的清晨：阿珍与她的三十头牦牛</h3>
+            <p>镜头从凌晨四点半开始，跟随阿珍完成一天的第一次挤奶。她说，牛群认得她的脚步声，这比任何闹钟都准。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜爱 <span class="num">216</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="河滩集市 一场没有招牌的星期日">
+          <div class="card-media">
+            <span class="card-badge">生活</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="雪域之下网红视频《河滩集市》：人们在河滩边搭建简易摊位交易青稞与奶制品" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>河滩集市：一场没有招牌的星期日</h3>
+            <p>每个星期日，河滩边会自发聚起几十个摊位。这里没有固定规则，价格靠商量，熟客靠记忆，热闹里带着一种松弛。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜爱 <span class="num">174</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="雪山" data-title="雪线之上 三个人的垭口值守">
+          <div class="card-media">
+            <span class="card-badge">雪山</span>
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="雪域之下网红视频《雪线之上》：三名值守人员在垭口营地整理装备" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>雪线之上：三个人的垭口值守</h3>
+            <p>在海拔四千七百米的垭口，三个人轮流观测风力与道路状况。他们最怕的不是冷，而是一整天的沉默。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜爱 <span class="num">302</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手艺" data-title="毡房之外 老手艺人重铺新毡">
+          <div class="card-media">
+            <span class="card-badge">手艺</span>
+            <img src="https://images.unsplash.com/photo-1518098268026-4e89f1a2cd8e?auto=format&fit=crop&w=800&q=70" alt="雪域之下网红视频《毡房之外》：老手艺人铺展羊毛毡并检查针脚" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>毡房之外：老手艺人重铺新毡</h3>
+            <p>一张毡能用二十年。老匠人把旧毡拆下、洗净、重新铺平，动作缓慢却毫不迟疑，像给老屋换上一层新的皮。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜爱 <span class="num">139</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物" data-title="回村的年轻人 一台相机和一间小屋">
+          <div class="card-media">
+            <span class="card-badge">人物</span>
+            <img src="https://images.unsplash.com/photo-1508898578281-774ac4893c0c?auto=format&fit=crop&w=800&q=70" alt="雪域之下网红视频《回村的年轻人》：青年在屋前架设相机记录村庄日常" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>回村的年轻人：一台相机和一间小屋</h3>
+            <p>他把在城里学到的剪辑带回村子，用二手相机拍邻居、拍羊群、也拍自己。视频不长，却让外出的人看到了家。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜爱 <span class="num">251</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="风雪午后 屋内的一顿热饭">
+          <div class="card-media">
+            <span class="card-badge">生活</span>
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=800&q=70" alt="雪域之下网红视频《风雪午后》：窗外风雪交加，屋内炉火旁摆着热茶与面食" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>风雪午后：屋内的一顿热饭</h3>
+            <p>暴雪封路的日子，一家人围着炉子做饭。影片没有旁白，只有锅盖的轻响和窗外一阵阵的风声。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜爱 <span class="num">188</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">幕后纪事</span>
+        <h2 id="storyTitle">灰心和雪域之下网红视频的六年时间线</h2>
+        <p>从一台借来的相机，到一支稳定的小队伍，我们把每一次进山的经验都留在了作品之外。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=900&q=70" alt="雪域之下网红视频摄制组在高原村落中架设三脚架与收音设备" loading="lazy" width="900" height="720">
+        </figure>
+        <ol class="timeline">
+          <li>
+            <strong>2020 · 初次进山</strong>
+            <span>用一台借来的相机拍下第一段雪后村道。画面抖动、收音嘈杂，却第一次让别人看见这里起床的样子。</span>
+          </li>
+          <li>
+            <strong>2021 · 学会等待</strong>
+            <span>放弃了“拍到即完成”的想法，开始住在村里，等一场该来的雪、一次该发生的谈话。</span>
+          </li>
+          <li>
+            <strong>2022 · 双语字幕</strong>
+            <span>为雪域之下网红视频建立双语字幕规范，让不懂藏语的观众也能理解对话里的语气与分寸。</span>
+          </li>
+          <li>
+            <strong>2023 · 影像存档</strong>
+            <span>整理超过一千小时素材，建立按人物、地点、季节分类的民间影像档案。</span>
+          </li>
+          <li>
+            <strong>2025 · 讲述者回看</strong>
+            <span>把成片先给被拍摄者观看设为固定流程，不为热度修改真实发生过的对话。</span>
+          </li>
+          <li>
+            <strong>2026 · 持续更新</strong>
+            <span>灰心和雪域之下网红视频计划保持每月两部的更新节奏，继续把高原日常拍得更耐看。</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-band" aria-label="创作者手记">
+    <div class="wrap">
+      <blockquote>
+        “雪域之下最动人的从来不是壮观，而是那些重复了上千次的小动作：生火、喂牛、关门、递出一碗热茶。灰心和雪域之下网红视频想把这些动作留下来。”
+        <cite>—— 影像计划发起人 手记</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">如何更好地观看雪域之下网红视频</h2>
+        <p>高原纪实短片的节奏与城市短视频不同，给它多一点耐心，会得到完全不同的观感。</p>
+      </div>
+      <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <article class="card">
+          <div class="card-body">
+            <h3>戴耳机观看</h3>
+            <p>影片保留了大量现场声，风声、牦牛铃、炉火与远处的说话声共同构成了环境。使用耳机能听见这些被手机外放过滤掉的层次。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>先看人，再看景</h3>
+            <p>建议第一遍关注人物的动作与停顿，第二遍再看背景中的雪山与光线变化。灰心和雪域之下网红视频的镜头语言鼓励这样的重复观看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>打开双语字幕</h3>
+            <p>对话中的语气词与语速变化被字幕如实保留，字幕不是装饰，而是理解讲述者情绪的重要入口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>按主题连续观看</h3>
+            <p>把同一主题的三到四部短片放在一起看，会更容易发现雪域之下不同人物之间相似的生活节奏与差异。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于灰心和雪域之下网红视频的常见问题</h2>
+        <p>点击问题展开答案，了解拍摄方式、更新节奏与合作办法。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">雪域之下网红视频的拍摄会打扰当地生活吗？</button></h3>
+          <div class="faq-a"><p>摄制组通常只有两人，使用手持与小型收音设备，尽量按受访者原本的时间表工作。拍摄前会说明镜头去向，拍摄中不安排台词，也不要求重复动作，成片发布前会先请讲述者观看确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">为什么短片长度普遍在八分钟以内？</button></h3>
+          <div class="faq-a"><p>灰心和雪域之下网红视频希望每部作品只讲清楚一件事：一个清晨、一次聚会或一双手的分寸。短时长让观众更容易完整看完，也更符合日常生活的节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">字幕为什么同时提供中文与英文？</button></h3>
+          <div class="faq-a"><p>双语字幕让不同语言的观众都能进入对话语境。字幕组会与讲述者核对特殊称谓与地名，避免把地方性的说法简化成模糊的通用词。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">作品多久更新一次？</button></h3>
+          <div class="faq-a"><p>目前保持每月两部的节奏，冬季与春季因天气与转场原因可能略有调整。重要节气与村落活动期间会增加临时更新，具体安排以页面作品图鉴为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">可以推荐一座雪山或一个村庄作为选题吗？</button></h3>
+          <div class="faq-a"><p>非常欢迎。我们更看重的是有人愿意讲述自己的生活。你可以通过下方“参与创作”入口提交线索，说明你认识的人、时间与大致内容，编辑会在一周内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">参与灰心和雪域之下网红视频</h2>
+        <p>无论是提供一段村庄线索、分享一部作品，还是想成为短期摄制成员，我们都欢迎直接联系我们。真实的故事值得被认真地记录下来。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制页面链接</button>
+          <button class="btn btn-ghost" id="openSubmit" type="button" style="border-color:var(--brand);color:var(--brand-deep)">提交创作线索</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>灰心和雪域之下网红视频</h4>
+        <p style="font-size:.9rem;margin:.2rem 0 0">一个以高原纪实为核心的小型影像计划。用生活化的镜头记录雪域之下的人、事与日常，让真实被看见、被理解、被长久保留。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">创作理念</a></li>
+          <li><a href="#works">作品图鉴</a></li>
+          <li><a href="#story">幕后纪事</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解更多</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">参与创作</a></li>
+          <li><a href="#works">雪域之下短片</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 灰心和雪域之下网红视频 · 高原纪实影像计划</span>
+      <span>页面内容持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交创作线索</h3>
+    <p>请简单描述你想记录的人物或场景，方便编辑判断是否需要进一步沟通。</p>
+    <label class="sr-only" for="submitTitleInput">线索标题</label>
+    <input id="submitTitleInput" type="text" placeholder="线索标题，例如：村里的一次转场">
+    <label class="sr-only" for="submitDesc">线索描述</label>
+    <textarea id="submitDesc" rows="4" placeholder="地点、时间、人物与想记录的内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeSubmit" type="button" style="border-color:var(--line);color:var(--ink-2)">取消</button>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Works filter + search */
+  var searchInput = document.getElementById('workSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var title = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var textOk = !q || title.indexOf(q) !== -1;
+      var visible = catOk && textOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+
+    var old = document.querySelector('#cardGrid .empty-state');
+    if(shown === 0){
+      if(!old){
+        var div = document.createElement('div');
+        div.className = 'empty-state';
+        div.textContent = '没有找到匹配的雪域之下短片，换个关键词或切换筛选试试。';
+        document.getElementById('cardGrid').appendChild(div);
+      }
+    } else if(old){
+      old.remove();
+    }
+    resultNote.textContent = '当前显示 ' + shown + ' 部作品';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like / Save / Share */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(numEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = count - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-liked');
+        btn.firstChild.textContent = '♡ 喜爱 ';
+      }else{
+        numEl.textContent = count + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-liked');
+        btn.firstChild.textContent = '♥ 已喜爱 ';
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('is-saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏列表');
+    });
+  });
+
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card.dataset.title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href + ' · ' + title).then(function(){
+          showToast('分享文本已复制到剪贴板');
+        }, function(){
+          showToast('分享链接：' + location.href);
+        });
+      }else{
+        showToast('分享链接：' + location.href);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.contains('open');
+      item.classList.toggle('open', !open);
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* Copy page link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* Submit modal */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+  function openModal(){ modal.classList.add('open'); document.getElementById('submitTitleInput').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  openSubmit.addEventListener('click', openModal);
+  closeSubmit.addEventListener('click', closeModal);
+  sendSubmit.addEventListener('click', function(){
+    var t = document.getElementById('submitTitleInput').value.trim();
+    closeModal();
+    showToast(t ? '线索已提交，编辑会尽快联系你' : '请先填写线索标题');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xueyuzhixia.example/#website",
+      "url": "https://www.xueyuzhixia.example/",
+      "name": "灰心和雪域之下网红视频",
+      "description": "灰心和雪域之下网红视频：聚焦高原纪实短片创作，记录雪山之下的真实人物与生活片段。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.xueyuzhixia.example/#brand",
+      "name": "灰心和雪域之下网红视频",
+      "description": "以高原纪实为核心的小型影像计划，记录雪域之下的人、事与日常。",
+      "url": "https://www.xueyuzhixia.example/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.xueyuzhixia.example/#webpage",
+      "url": "https://www.xueyuzhixia.example/",
+      "name": "灰心和雪域之下网红视频_高原纪实短片_藏地影像创作者",
+      "isPartOf": { "@id": "https://www.xueyuzhixia.example/#website" },
+      "about": { "@id": "https://www.xueyuzhixia.example/#brand" },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "雪域之下网红视频的拍摄会打扰当地生活吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "摄制组通常只有两人，使用手持与小型收音设备，尽量按受访者原本的时间表工作，成片发布前会先请讲述者观看确认。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么短片长度普遍在八分钟以内？",
+          "acceptedAnswer": { "@type": "Answer", "text": "每部作品只讲清楚一件事：一个清晨、一次聚会或一双手的分寸，短时长让观众更容易完整看完。" }
+        },
+        {
+          "@type": "Question",
+          "name": "字幕为什么同时提供中文与英文？",
+          "acceptedAnswer": { "@type": "Answer", "text": "双语字幕让不同语言的观众都能进入对话语境，字幕组会与讲述者核对特殊称谓与地名。" }
+        },
+        {
+          "@type": "Question",
+          "name": "作品多久更新一次？",
+          "acceptedAnswer": { "@type": "Answer", "text": "目前保持每月两部的节奏，冬季与春季因天气与转场原因可能略有调整。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
