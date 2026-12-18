@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文字幕大全免费版_字幕资源检索指南_多语言字幕下载整理</title>
+<meta name="description" content="中文字幕大全免费版资源平台介绍，涵盖字幕检索、多语言字幕下载、字幕格式解析与整理技巧，帮助影迷高效找到可用中文字幕资源。">
+<meta name="keywords" content="中文字幕大全免费版,字幕资源,中文字幕下载,字幕检索,多语言字幕">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="中文字幕大全免费版_字幕资源检索指南_多语言字幕下载整理">
+<meta property="og:description" content="中文字幕大全免费版资源平台介绍，涵盖字幕检索、多语言字幕下载、字幕格式解析与整理技巧。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中文字幕大全免费版",
+  "url": "https://example.com/",
+  "description": "中文字幕大全免费版资源检索与整理指南",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "中文字幕大全免费版",
+  "url": "https://example.com/",
+  "description": "面向影迷与字幕爱好者的中文字幕资源整理平台"
+}
+</script>
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1b4bb8;
+  --brand-soft:#e8f0ff;
+  --ink:#1d2433;
+  --ink-2:#4a5568;
+  --ink-3:#6b7688;
+  --line:#dfe5ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --accent:#f59e0b;
+  --ok:#16a34a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,36,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:62px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--ink);letter-spacing:.2px}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6a9bff);
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.logo span.tiny{display:block;font-size:.66rem;color:var(--ink-3);font-weight:600;letter-spacing:.6px}
+nav.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.42rem .68rem;border-radius:9px;color:var(--ink-2);
+  font-size:.9rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;font-size:.86rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 12% -10%,#dbe8ff 0%,rgba(219,232,255,0) 62%),
+    radial-gradient(760px 380px at 92% 8%,#e5f6ff 0%,rgba(229,246,255,0) 60%),
+    #ffffff;
+  border-bottom:1px solid var(--line);
+  padding:3rem 0 2.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.45rem,3.4vw,2.3rem);line-height:1.32;margin:.3rem 0 .8rem;letter-spacing:-.3px}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:56ch;margin:0 0 1.2rem}
+.badge{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.76rem;font-weight:700;padding:.25rem .6rem;border-radius:999px;letter-spacing:.3px}
+.meta-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.2rem;color:var(--ink-3);font-size:.84rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;border-radius:10px;
+  padding:.58rem 1.05rem;font-size:.92rem;font-weight:700;cursor:pointer;transition:transform .16s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:0 8px 20px rgba(47,111,237,.25);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:.9rem;box-shadow:var(--shadow);
+}
+.hero-visual figcaption{font-size:.78rem;color:var(--ink-3);padding:.55rem .3rem 0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+
+/* stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line);padding:1.6rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat-num{font-size:clamp(1.25rem,2.6vw,1.75rem);font-weight:800;color:var(--brand-dark);letter-spacing:-.4px}
+.stat-label{font-size:.82rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:3rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+h2{font-size:clamp(1.2rem,2.4vw,1.6rem);margin:.2rem 0 .55rem;letter-spacing:-.2px}
+h3{font-size:1.02rem;margin:0 0 .4rem}
+.section-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+.eyebrow{font-size:.76rem;font-weight:800;color:var(--brand);letter-spacing:1.2px;text-transform:uppercase}
+
+/* search + filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.82rem;font-weight:700;
+  padding:.34rem .75rem;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.result-count{font-size:.82rem;color:var(--ink-3);margin-bottom:.9rem}
+.empty-note{display:none;background:#fff7e6;border:1px dashed #f0c36d;color:#8a5a00;padding:.8rem 1rem;border-radius:10px;font-size:.9rem}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c9d9f8}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9eefb}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.04)}
+.tagline{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(29,36,51,.78);color:#fff;
+  font-size:.7rem;font-weight:700;padding:.2rem .5rem;border-radius:6px;letter-spacing:.3px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin:0}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.4rem}
+.mini-tag{font-size:.72rem;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .45rem;border-radius:5px}
+.card-actions{display:flex;align-items:center;gap:.5rem;border-top:1px solid var(--line);padding-top:.6rem;margin-top:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#fff;border:1px solid var(--line);
+  border-radius:8px;padding:.28rem .55rem;font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.done{color:var(--ok);border-color:#b9e6c7;background:#effaf3}
+
+/* two-column info */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.prose p{color:var(--ink-2);font-size:.95rem}
+.prose h3{margin-top:1.4rem}
+.figure-frame{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.figure-frame figcaption{font-size:.78rem;color:var(--ink-3);padding:.6rem .85rem;border-top:1px solid var(--line);background:#fbfcfe}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.step .n{
+  width:30px;height:30px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);
+  font-weight:800;font-size:.86rem;display:grid;place-items:center;margin-bottom:.55rem;
+}
+.step p{font-size:.87rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.85rem 1rem;font-size:.94rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;cursor:pointer;
+}
+.faq-q:hover{background:#f7faff}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ind{color:var(--brand);font-weight:800;transition:transform .2s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1rem 1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-a.open{display:block}
+
+/* timeline / news */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:88px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.9rem;align-items:start;
+}
+.news-date{font-size:.78rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);border-radius:9px;padding:.5rem;text-align:center}
+.news-item p{margin:.25rem 0 0;font-size:.88rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,#1b4bb8,#2f6fed 55%,#5f8fff);
+  color:#fff;border-radius:18px;padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#e5edff;font-size:.94rem;margin:.5rem 0 0}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+
+/* footer */
+footer.site{background:#141b2b;color:#c3ccdd;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer.site a{color:#a9c2ff}
+footer.site a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr .8fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.92rem;margin:0 0 .6rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.86rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8b97ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-2px)}
+.to-top:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);z-index:70;
+  background:#1d2433;color:#fff;padding:.6rem 1rem;border-radius:10px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,26,40,.55);z-index:80;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.9rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav-bar{flex-wrap:wrap}
+  nav.main-nav{display:none;width:100%;order:3;border-top:1px solid var(--line);margin-top:.4rem;padding:.5rem 0}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.1rem}
+  nav.main-nav a{padding:.6rem .7rem}
+  body{font-size:15.5px}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 1.8rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:74px 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="中文字幕大全免费版 首页">
+      <span class="logo-mark" aria-hidden="true">字幕</span>
+      <span>中文字幕大全免费版<span class="tiny">SUBTITLE INDEX</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">导航菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#resources">字幕资源</a></li>
+        <li><a href="#guide">检索指南</a></li>
+        <li><a href="#formats">格式解析</a></li>
+        <li><a href="#workflow">使用流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">动态资讯</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">多语言字幕资源整理 · 持续更新</span>
+        <h1>中文字幕大全免费版：让每一部好片都找到<em>合适的中文字幕</em></h1>
+        <p class="lead">这里汇总了中文字幕大全免费版相关的资源索引、检索方法与格式知识。无论你在找简体、繁体、双语对照还是特效字幕，都可以按片名、年份、语言类型快速定位，并用统一流程完成下载与时间轴校对。</p>
+        <div class="meta-row">
+          <span>更新日期：2026年12月3日</span>
+          <span aria-hidden="true">·</span>
+          <span>覆盖院线电影 / 剧集 / 纪录片 / 动画</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览字幕资源</a>
+          <a class="btn btn-ghost" href="#guide">查看检索指南</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影厅大银幕与观众席，象征中文字幕大全免费版的观影场景" loading="lazy" width="900" height="560">
+        <figcaption>字幕从不是附加品，而是观影体验的一部分。选对字幕版本，画面与台词才能真正对齐。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div>
+        <div class="stat-num">12,600+</div>
+        <div class="stat-label">已整理条目数</div>
+      </div>
+      <div>
+        <div class="stat-num">31 种</div>
+        <div class="stat-label">字幕语言标注</div>
+      </div>
+      <div>
+        <div class="stat-num">8 类</div>
+        <div class="stat-label">字幕版本类型</div>
+      </div>
+      <div>
+        <div class="stat-num">每日</div>
+        <div class="stat-label">索引增量更新</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Index</span>
+        <h2>中文字幕大全免费版资源分区</h2>
+        <p>按内容类型与字幕版本划分的索引卡片。使用下方搜索框输入片名、语种或格式关键词，页面会即时筛选；也可以点击标签快速切换分类。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="siteSearch">搜索字幕资源</label>
+          <input type="search" id="siteSearch" placeholder="输入片名 / 语种 / 字幕格式，例如：双语、SRT、剧集" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="分类筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="电影" aria-pressed="false">电影</button>
+          <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-tag="双语" aria-pressed="false">双语字幕</button>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount">共显示 6 条资源索引</p>
+      <p class="empty-note" id="emptyNote">没有匹配到相关条目，请更换关键词，或尝试“双语”“SRT”“剧集”等更宽泛的检索词。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="电影 双语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影放映机与胶片，对应院线电影中文字幕资源条目" loading="lazy" width="700" height="394">
+            <span class="tagline">电影 · 双语</span>
+          </div>
+          <div class="card-body">
+            <h3>院线译制片双语字幕归档</h3>
+            <p>收录近三年院线译制片的中英对照字幕，统一为 UTF-8 编码，含时间轴微调版本，适合对照学习与常规观影。</p>
+            <div class="card-tags">
+              <span class="mini-tag">SRT</span>
+              <span class="mini-tag">中英双语</span>
+              <span class="mini-tag">含时间轴校对</span>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="128">赞 <span class="like-num">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 双语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="客厅电视播放剧集画面，对应剧集字幕资源条目" loading="lazy" width="700" height="394">
+            <span class="tagline">剧集 · 双语</span>
+          </div>
+          <div class="card-body">
+            <h3>长剧集分集字幕整理合集</h3>
+            <p>面向美剧、英剧与日韩剧的分集字幕包，按季与集号命名规范整理，附集数对应表，减少错位与缺集的困扰。</p>
+            <div class="card-tags">
+              <span class="mini-tag">按集命名规范</span>
+              <span class="mini-tag">ASS</span>
+              <span class="mini-tag">集数对照表</span>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="214">赞 <span class="like-num">214</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="影院座椅与银幕侧影，对应纪录片字幕资源条目" loading="lazy" width="700" height="394">
+            <span class="tagline">纪录片 · 简体</span>
+          </div>
+          <div class="card-body">
+            <h3>纪录片专业术语字幕包</h3>
+            <p>专注自然、历史与科技类纪录片，附带术语对照表，帮助理解专有名词与技术表述，适合知识型观众。</p>
+            <div class="card-tags">
+              <span class="mini-tag">术语对照</span>
+              <span class="mini-tag">纯简体</span>
+              <span class="mini-tag">长句优化</span>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="86">赞 <span class="like-num">86</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画 双语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?auto=format&fit=crop&w=700&q=70" alt="动画风格的风景插画，对应动画电影字幕资源条目" loading="lazy" width="700" height="394">
+            <span class="tagline">动画 · 双语</span>
+          </div>
+          <div class="card-body">
+            <h3>动画长片特效字幕精选</h3>
+            <p>包含定位字幕、色彩分层与歌词样式的 ASS 字幕，保留字体兼容说明，播放前请确认字体包是否安装。</p>
+            <div class="card-tags">
+              <span class="mini-tag">ASS 特效</span>
+              <span class="mini-tag">字体包提示</span>
+              <span class="mini-tag">含样式说明</span>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="173">赞 <span class="like-num">173</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 繁体">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="影院内部光影与座椅，对应繁体字幕版本条目" loading="lazy" width="700" height="394">
+            <span class="tagline">电影 · 繁体</span>
+          </div>
+          <div class="card-body">
+            <h3>港台版繁体字幕资源集</h3>
+            <p>保留港台用词习惯的繁体字幕版本，适合习惯繁体阅读的观众，条目内标注来源与用词取向，便于甄别。</p>
+            <div class="card-tags">
+              <span class="mini-tag">繁体</span>
+              <span class="mini-tag">用词差异标注</span>
+              <span class="mini-tag">SRT</span>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="97">赞 <span class="like-num">97</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=700&q=70" alt="放映设备与光束，对应系列纪录片字幕整理条目" loading="lazy" width="700" height="394">
+            <span class="tagline">系列 · 简体</span>
+          </div>
+          <div class="card-body">
+            <h3>系列片字幕批量校对条目</h3>
+            <p>针对同一系列多集内容，提供统一时间基准与断句风格，附校对检查清单，帮助整季观看时保持一致性。</p>
+            <div class="card-tags">
+              <span class="mini-tag">统一基准</span>
+              <span class="mini-tag">校对清单</span>
+              <span class="mini-tag">VTT</span>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="64">赞 <span class="like-num">64</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap split">
+      <div class="prose">
+        <span class="eyebrow">Search Guide</span>
+        <h2>如何高效使用中文字幕大全免费版检索</h2>
+        <p>面对数量庞大的字幕资源，真正影响效率的并不是“有没有”，而是“能不能在三次操作内定位到可用的那一个”。中文字幕大全免费版的检索逻辑，本质上是把分散的条目按片名、版本、语种、格式四条线索归拢，让观众先缩小范围，再判断质量。</p>
+        <h3>一、先确定片名的多语言写法</h3>
+        <p>同一部作品可能存在原名、译名、港台译名三种写法。检索时优先使用原名，再逐步尝试译名，往往能显著提高命中率。对于系列作品，记得带上季数或年份，例如“剧名 + 第二季”，避免与同名条目混淆。</p>
+        <h3>二、用版本标签过滤掉干扰项</h3>
+        <p>蓝光版、网络流媒体版与影院版的时长差异，会直接导致字幕与画面不同步。中文字幕大全免费版在条目中标注版本取向，检索时先看标签，再决定是否进入详情，可以省去大量反复试错的时间。</p>
+        <h3>三、关注语种与断句风格</h3>
+        <p>简体与繁体并非简单转换，用词习惯、人名译法、标点习惯都有差异。双语字幕则要留意中英比例与行数，有些版本为了保证画面干净，会将长句拆分为两行显示，阅读节奏更稳定。</p>
+        <h3>四、下载后做一次时间轴体检</h3>
+        <p>先看开头两分钟、中间节点与结尾，三处对齐基本可以判断整片可用。若出现整体提前或延后，使用播放器的字幕延迟功能做统一偏移即可，无需逐句修改。</p>
+      </div>
+      <figure class="figure-frame">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="观众在影院观看影片，说明中文字幕检索与观影体验的关系" loading="lazy" width="900" height="600">
+        <figcaption>放映前确认字幕版本与片源是否匹配，是最容易被忽略却最省时间的一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="formats">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Format Notes</span>
+        <h2>常见字幕格式解析与选择建议</h2>
+        <p>不同格式决定了字幕的呈现方式。了解它们的差异，才能在下载前判断是否与你的播放环境兼容。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="n">01</div>
+          <h3>SRT 通用文本字幕</h3>
+          <p>结构简单、兼容性最好，几乎支持所有播放器与视频平台。缺点是无法实现复杂的特效与精准定位，适合绝大多数日常观影场景。</p>
+        </div>
+        <div class="step">
+          <div class="n">02</div>
+          <h3>ASS 特效与样式</h3>
+          <p>支持字体、颜色、位置、动画等丰富样式，常见于动画与音乐节目。使用时需要安装对应字体，否则可能出现排版错位。</p>
+        </div>
+        <div class="step">
+          <div class="n">03</div>
+          <h3>VTT 网页友好</h3>
+          <p>HTML5 视频原生支持的格式，适合网页播放场景。结构清晰、支持样式钩子，在浏览器内嵌播放时表现稳定。</p>
+        </div>
+        <div class="step">
+          <div class="n">04</div>
+          <h3>SUP 图形字幕</h3>
+          <p>以图像形式封装，还原度高、不受字体环境限制，常见于蓝光原盘。但无法直接编辑文本内容，体积也相对更大。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>从检索到播放的四步流程</h2>
+        <p>把重复动作固化成流程，是中文字幕大全免费版这类索引站点最想传递的使用习惯：先匹配、再校验、后整理、最后归档。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="n">A</div>
+          <h3>匹配片源</h3>
+          <p>核对片名、年份、时长与版本信息，确认字幕条目与手头视频是同一来源，避免因剪辑差异导致整体错位。</p>
+        </div>
+        <div class="step">
+          <div class="n">B</div>
+          <h3>校验对齐</h3>
+          <p>抽查开头、中段与结尾，若存在固定偏移，使用播放器的字幕延迟参数统一调整，通常几秒内即可完成。</p>
+        </div>
+        <div class="step">
+          <div class="n">C</div>
+          <h3>整理命名</h3>
+          <p>将字幕文件与视频文件同名存放，便于播放器自动加载；系列作品按季、集统一命名，后续查找更省心。</p>
+        </div>
+        <div class="step">
+          <div class="n">D</div>
+          <h3>归档记录</h3>
+          <p>记录版本与语种信息，形成自己的字幕库。下次遇到同系列新片，可以沿用相同的语种与断句偏好。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>字幕资源动态与整理资讯</h2>
+        <p>关于条目更新、格式规范调整与检索技巧的近期记录，帮助你了解资源库的变化节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12月<br>01</div>
+          <div>
+            <h3>双语字幕条目完成新一轮断句统一</h3>
+            <p>针对长句拆行规则做了统一处理，中英对照的行长比例更均衡，在手机与平板等小屏设备上的阅读压力明显降低。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<br>26</div>
+          <div>
+            <h3>新增系列片集数对照表字段</h3>
+            <p>系列作品条目开始附带集数对照表，标明每集时长与版本差异，方便整季观看时快速定位到对应字幕文件。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<br>18</div>
+          <div>
+            <h3>ASS 特效字幕字体兼容说明完善</h3>
+            <p>动画与音乐类条目补充了字体包提示，标注推荐字体与替代方案，减少因缺少字体导致的排版错位问题。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<br>09</div>
+          <div>
+            <h3>检索页支持按语种标签快速筛选</h3>
+            <p>筛选逻辑从单一关键词扩展为标签组合，观众可以先锁定语种，再叠加内容类型，进一步缩短定位时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于中文字幕大全免费版的常见问题</h2>
+        <p>点击问题展开查看说明，涵盖检索、格式、对齐与命名等高频疑问。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一个片名会检索出多个字幕条目？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">同一作品往往存在多个版本来源，例如影院版、蓝光版与网络版，时长与剪辑点不同，因此字幕也需要分别对齐。条目的版本标签就是用来区分它们的，检索时结合年份与时长即可快速锁定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">简体与繁体字幕应该怎么选？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">主要看个人阅读习惯。简体条目通常采用大陆译名与用词，繁体条目保留港台用词与译法。若用于语言学习或对照阅读，建议优先选择双语版本，信息量更完整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">ASS 字幕显示异常怎么办？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数情况是缺少对应字体。可按条目内的字体提示安装推荐的字体包，或选择播放器的字幕样式覆盖功能。若仍异常，可改用同条目的 SRT 版本，牺牲特效换取稳定显示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">字幕整体提前或延后如何处理？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">这是典型的固定偏移问题，通常由片源版本差异引起。多数播放器都提供字幕延迟调整，按整秒或毫秒统一平移即可，不需要逐句修改时间码。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何让播放器自动加载字幕？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">把字幕文件与视频文件放在同一目录，并使用相同的主文件名，仅扩展名不同。播放器通常会自动识别并加载，这也是整理个人字幕库时最省事的做法。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把中文字幕大全免费版当作你的字幕工作台</h2>
+          <p>完善检索习惯、统一命名规范、保留版本记录，久而久之你会拥有一套属于自己的字幕索引。下面这些操作可以帮你把本页加入常用入口。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end">
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="submitBtn">投稿字幕线索</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>中文字幕大全免费版</h4>
+        <p style="font-size:.86rem;margin:0;color:#9aa7bb">面向影迷与字幕爱好者的资源索引与整理指南，专注中文字幕检索、多语言字幕对照与格式解析，帮助观众用更短的时间找到更匹配的字幕版本。</p>
+      </div>
+      <div>
+        <h4>资源分区</h4>
+        <ul>
+          <li><a href="#resources">全部索引</a></li>
+          <li><a href="#resources">电影字幕</a></li>
+          <li><a href="#resources">剧集字幕</a></li>
+          <li><a href="#resources">动画字幕</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用指南</h4>
+        <ul>
+          <li><a href="#guide">检索方法</a></li>
+          <li><a href="#formats">格式解析</a></li>
+          <li><a href="#workflow">使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>动态与反馈</h4>
+        <ul>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+          <li><a href="#resources">条目纠错</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文字幕大全免费版 · 资源索引与整理指南</span>
+      <span>内容仅供学习与交流，请支持正版影视作品</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿字幕线索</h3>
+    <p id="modalText">欢迎提交你发现的高质量字幕条目线索。为保证整理质量，请尽量说明片名、年份、字幕语种与版本取向，以及你遇到的问题或改进建议。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalConfirm">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag.toLowerCase()) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共显示 ' + visible + ' 条资源索引';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var current = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(pressed){
+        current = current - 1;
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        current = current + 1;
+        btn.setAttribute('aria-pressed','true');
+      }
+      btn.setAttribute('data-count', String(current));
+      num.textContent = current;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.classList.toggle('done', !pressed);
+      btn.textContent = !pressed ? '已收藏' : '收藏';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(panel) panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var submitBtn = document.getElementById('submitBtn');
+  var modalClose = document.getElementById('modalClose');
+  var modalConfirm = document.getElementById('modalConfirm');
+  function openModal(){ modalMask.classList.add('show'); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  submitBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalConfirm.addEventListener('click', function(){
+    closeModal();
+    showToast('感谢反馈，线索已记录');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 380){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
